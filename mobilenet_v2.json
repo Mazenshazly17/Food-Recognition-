@@ -1,0 +1,141 @@
+{
+  "name": "mobilenet_v2",
+  "type": "pretrained",
+  "accuracy": 0.8812,
+  "precision_macro": 0.8833070349106611,
+  "recall_macro": 0.8812000000000001,
+  "f1_macro": 0.8814750155814771,
+  "params": 2236682,
+  "size_mb": 9.19,
+  "train_time_s": 1044.5,
+  "inference_ms_cpu": 23.55,
+  "inference_ms_gpu": 8.16,
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "seed": 42,
+  "best_ft_lr": 0.0003,
+  "fe_epochs": 5,
+  "ft_epochs": 8,
+  "tuning": [
+    {
+      "lr": 0.0003,
+      "best_val_acc": 0.7973333333333333,
+      "seconds": 156
+    },
+    {
+      "lr": 0.0001,
+      "best_val_acc": 0.776,
+      "seconds": 169
+    },
+    {
+      "lr": 3e-05,
+      "best_val_acc": 0.7073333333333334,
+      "seconds": 115
+    }
+  ],
+  "history": [
+    {
+      "phase": "feature-extraction",
+      "epoch": 1,
+      "train_loss": 1.5576917114257813,
+      "train_acc": 0.5473333333333333,
+      "val_loss": 1.157363379796346,
+      "val_acc": 0.658
+    },
+    {
+      "phase": "feature-extraction",
+      "epoch": 2,
+      "train_loss": 1.113991357167562,
+      "train_acc": 0.661,
+      "val_loss": 0.989154216448466,
+      "val_acc": 0.6913333333333334
+    },
+    {
+      "phase": "feature-extraction",
+      "epoch": 3,
+      "train_loss": 1.012015728632609,
+      "train_acc": 0.6836666666666666,
+      "val_loss": 0.9322908404668172,
+      "val_acc": 0.702
+    },
+    {
+      "phase": "feature-extraction",
+      "epoch": 4,
+      "train_loss": 0.9552088085810343,
+      "train_acc": 0.7038333333333333,
+      "val_loss": 0.8997853457132975,
+      "val_acc": 0.7146666666666667
+    },
+    {
+      "phase": "feature-extraction",
+      "epoch": 5,
+      "train_loss": 0.9420015077590942,
+      "train_acc": 0.701,
+      "val_loss": 0.8954805717468262,
+      "val_acc": 0.718
+    },
+    {
+      "phase": "fine-tuning",
+      "epoch": 1,
+      "train_loss": 0.9349180862108867,
+      "train_acc": 0.6943333333333334,
+      "val_loss": 0.721100079536438,
+      "val_acc": 0.756
+    },
+    {
+      "phase": "fine-tuning",
+      "epoch": 2,
+      "train_loss": 0.594325046936671,
+      "train_acc": 0.8056666666666666,
+      "val_loss": 0.6019097611109415,
+      "val_acc": 0.7933333333333333
+    },
+    {
+      "phase": "fine-tuning",
+      "epoch": 3,
+      "train_loss": 0.4464580527941386,
+      "train_acc": 0.8496666666666667,
+      "val_loss": 0.5673722635904948,
+      "val_acc": 0.828
+    },
+    {
+      "phase": "fine-tuning",
+      "epoch": 4,
+      "train_loss": 0.33830803402264914,
+      "train_acc": 0.8901666666666667,
+      "val_loss": 0.5411368850072225,
+      "val_acc": 0.8286666666666667
+    },
+    {
+      "phase": "fine-tuning",
+      "epoch": 5,
+      "train_loss": 0.26746290679772694,
+      "train_acc": 0.9098333333333334,
+      "val_loss": 0.5111321687698365,
+      "val_acc": 0.842
+    },
+    {
+      "phase": "fine-tuning",
+      "epoch": 6,
+      "train_loss": 0.21116215272744496,
+      "train_acc": 0.9315,
+      "val_loss": 0.531762995560964,
+      "val_acc": 0.8353333333333334
+    },
+    {
+      "phase": "fine-tuning",
+      "epoch": 7,
+      "train_loss": 0.1702710635860761,
+      "train_acc": 0.9478333333333333,
+      "val_loss": 0.5281926196416219,
+      "val_acc": 0.842
+    },
+    {
+      "phase": "fine-tuning",
+      "epoch": 8,
+      "train_loss": 0.14627088940143584,
+      "train_acc": 0.9578333333333333,
+      "val_loss": 0.508190981388092,
+      "val_acc": 0.8486666666666667
+    }
+  ]
+}

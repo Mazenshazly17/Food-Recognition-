@@ -1,0 +1,4 @@
+{
+  "best_model": "convnext_tiny",
+  "f1_macro": 0.9358716694080836
+}

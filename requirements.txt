@@ -1,0 +1,18 @@
+torch>=2.3
+torchvision>=0.18
+numpy
+pandas
+scikit-learn
+matplotlib
+tabulate
+jupyter
+ipykernel
+pillow
+opencv-python
+# bonus: API, front end, real-time, quantization
+fastapi>=0.110
+uvicorn[standard]
+python-multipart
+requests
+onnx
+onnxruntime
